@@ -1,6 +1,6 @@
 ## About me
 
-I am a full-stack developer with 6 years of experience in IT, focusing on the end-to-end development of modern websites and web applications. I enjoy both UI/UX implementation and backend development. I love learning new things and experimenting with new approaches and technologies. I am currently completing my Master's degree in Information Systems Development at the Prague University of Economics and Business (VŠE).
+I am a full-stack developer with 6 years of experience in IT, focused on end-to-end development of modern websites and web applications. I have experience in both frontend and backend development, from UI/UX implementation to technical solutions for applications. I am a motivated team player who enjoys learning new technologies, developing my skills, and seeking opportunities for further professional growth. I am currently completing my Master's degree in Information Systems Development at the Prague University of Economics and Business (VŠE).
 
 ## TechStack
 
